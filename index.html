@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Love</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100">
+
+    <div id="startOverlay" class="fixed inset-0 bg-black bg-opacity-75 flex flex-col items-center justify-center z-50 cursor-pointer">
+        <h2 class="text-white text-4xl font-bold mb-4">Click here to start</h2>
+        <svg class="w-20 h-20 text-white" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"></path></svg>
+    </div>
+
+    <!-- Page 1: Landing (Deleted) -->
+
+    <!-- Page 2: Memories & Album -->
+    <div id="memoriesPage" class="page active">
+        <!-- Hero Section -->
+        <div class="h-screen flex flex-col items-center justify-center text-white bg-pink-50 text-center p-4 relative">
+            <h1 class="animated-text text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold text-pink-800 mb-8">happy birthdayyyy loubnatyyy my babeeee</h1>
+            <p class="text-lg sm:text-xl lg:text-2xl xl:text-3xl text-pink-700 mb-8 max-w-2xl text-center">hi babeee today zadtt my queenn {u} , i lovee u babe kbrty ylklba wiiitii 19 tmtm rana 9rib 3 years kifkif and hbit n9lk f ur birthday and u and me hmkono kifkif all this life we will marry inshalah and i hope nkon the best husband for u mn dok im trying kol mera nkon better i loveee u 9ad dnyaa mkfanich w9t nbd3 f site uk w9ti kifsh rah bdito brh brk ki kna nhdro f call o 3lbiha dok mhbitch nr9od hbit nkml o n3brlk asif ki mnich hn9dr nched m3ak hta 12 ik ur birthday is everything for u butttt n3wdkkk tomorrowww bl gift lkbiiiiiiir</p>
+            <div class="scroll-down-indicator absolute bottom-8">
+                <p class="text-lg text-pink-700">Scroll down</p>
+                <svg class="w-8 h-8 text-pink-700 mx-auto mt-2 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+            </div>
+        </div>
+        <div class="min-h-screen bg-pink-50 p-8">
+            <h2 class="text-4xl lg:text-5xl font-bold text-center text-pink-800 mb-8">Memory Lane & Our Interactive Timeline</h2>
+            <div class="max-w-4xl mx-auto">
+                <!-- Timeline -->
+                <div id="timeline" class="relative border-r-2 border-pink-300 ml-4">
+                    <!-- Timeline items will be injected by JS -->
+                </div>
+                <!-- Photo Album -->
+                <div class="mt-12">
+                    <h3 class="text-3xl lg:text-4xl font-bold text-center text-pink-800 mb-6">Photo Album</h3>
+                    <p class="text-center text-gray-600 mb-6">Click on any image to open the memories gallery...</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <!-- Album 1 Cover -->
+                        <div class="cursor-pointer group" onclick="openAlbumPopup(1)">
+                            <img src="pictures/gallery_album/1.jpg" alt="Album 1" class="w-full h-64 lg:h-80 object-cover rounded-lg shadow-lg transform group-hover:scale-105 group-hover:shadow-xl transition-all duration-300">
+                            <p class="text-center mt-2 text-pink-700 font-semibold lg:text-lg">Our First Memories Album</p>
+                        </div>
+                        <!-- Album 2 Cover -->
+                        <div class="cursor-pointer group" onclick="openAlbumPopup(2)">
+                            <img src="pictures/gallery_album/2.jpg" alt="Album 2" class="w-full h-64 lg:h-80 object-cover rounded-lg shadow-lg transform group-hover:scale-105 group-hover:shadow-xl transition-all duration-300">
+                            <p class="text-center mt-2 text-pink-700 font-semibold lg:text-lg">best moments with u</p>
+                        </div>
+                        <!-- Album 3 Cover -->
+                        <div class="cursor-pointer group" onclick="openAlbumPopup(3)">
+                            <img src="pictures/gallery_album/3.jpg" alt="Album 3" class="w-full h-64 lg:h-80 object-cover rounded-lg shadow-lg transform group-hover:scale-105 group-hover:shadow-xl transition-all duration-300">
+                            <p class="text-center mt-2 text-pink-700 font-semibold lg:text-lg">for ever</p>
+                        </div>
+                        <!-- Album 4 Cover -->
+                        <div class="cursor-pointer group" onclick="openAlbumPopup(4)">
+                            <img src="pictures/gallery_album/4.jpg" alt="Album 4" class="w-full h-64 lg:h-80 object-cover rounded-lg shadow-lg transform group-hover:scale-105 group-hover:shadow-xl transition-all duration-300">
+                            <p class="text-center mt-2 text-pink-700 font-semibold lg:text-lg">best smile in the word</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-12">
+                    <button onclick="changePage('quizPage')" class="bg-pink-600 text-white px-8 py-3 rounded-full font-bold hover:bg-pink-700 transition-colors duration-300 lg:px-10 lg:py-4 lg:text-xl">Ready for a challenge? Let's go to the quiz!</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 3: Digital Quiz -->
+    <div id="quizPage" class="page">
+        <div class="min-h-screen flex items-center justify-center bg-yellow-50 p-8">
+            <div class="max-w-2xl w-full bg-white p-8 rounded-2xl shadow-xl text-center">
+                <h2 class="text-4xl lg:text-5xl font-bold text-yellow-800 mb-6">Digital Quiz - 5 Questions About Me!</h2>
+                <form id="quizForm" class="space-y-4">
+                    <!-- Questions will be injected by JS -->
+                </form>
+                <button id="submitQuiz" onclick="showQuizResult()" class="bg-yellow-500 text-white px-8 py-3 rounded-full font-bold mt-6 hover:bg-yellow-600 transition-all duration-300 disabled:bg-gray-300 disabled:cursor-not-allowed lg:px-10 lg:py-4 lg:text-xl" disabled>Check Answers</button>
+                <div id="quizResult" class="hidden mt-6 p-4 bg-green-100 text-green-800 rounded-lg">
+                    <p class="text-xl lg:text-2xl font-bold">Yaaay, you got 5 correct answers! I love you so much! ❤️</p>
+                    <button onclick="changePage('countdownPage')" class="bg-green-600 text-white px-6 py-2 rounded-full font-bold mt-4 hover:bg-green-700 lg:px-8 lg:py-3 lg:text-xl">See the big surprise!</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 4: Surprise Countdown -->
+    <div id="countdownPage" class="page">
+        <div class="min-h-screen flex flex-col items-center justify-center bg-gray-900 text-white p-8">
+            <h2 class="text-5xl lg:text-6xl font-bold text-center mb-4">The Big Birthday Surprise 🌟</h2>
+            <p class="text-2xl lg:text-3xl text-gray-300 mb-8">Countdown to the awaited moment...</p>
+            <div id="countdownTimer" class="flex flex-wrap justify-center items-center gap-4 text-center">
+                <div class="bg-gray-800 p-4 sm:p-6 lg:p-8 rounded-lg w-24 sm:w-auto">
+                    <span id="days" class="text-4xl sm:text-5xl lg:text-6xl font-bold">00</span>
+                    <span class="block text-sm sm:text-lg">Days</span>
+                </div>
+                <div class="bg-gray-800 p-4 sm:p-6 lg:p-8 rounded-lg w-24 sm:w-auto">
+                    <span id="hours" class="text-4xl sm:text-5xl lg:text-6xl font-bold">00</span>
+                    <span class="block text-sm sm:text-lg">Hours</span>
+                </div>
+                <div class="bg-gray-800 p-4 sm:p-6 lg:p-8 rounded-lg w-24 sm:w-auto">
+                    <span id="minutes" class="text-4xl sm:text-5xl lg:text-6xl font-bold">00</span>
+                    <span class="block text-sm sm:text-lg">Minutes</span>
+                </div>
+                <div class="bg-gray-800 p-4 sm:p-6 lg:p-8 rounded-lg w-24 sm:w-auto">
+                    <span id="seconds" class="text-4xl sm:text-5xl lg:text-6xl font-bold">00</span>
+                    <span class="block text-sm sm:text-lg">Seconds</span>
+                </div>
+            </div>
+            <div id="finalSurprise" class="hidden text-center mt-8">
+                <h3 class="text-4xl font-bold text-yellow-400">The time has come!</h3>
+                <p class="text-2xl lg:text-3xl mt-4">Get ready for the real celebration tonight at 8 PM! I love you.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Album Popup Modal -->
+    <div id="albumPopup" class="fixed inset-0 bg-black bg-opacity-80 z-50 hidden items-center justify-center p-4 sm:p-6" onclick="closeAlbumPopup()">
+        <div class="bg-white rounded-lg p-4 sm:p-6 max-w-5xl w-full max-h-[95vh] flex flex-col" onclick="event.stopPropagation()">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="text-3xl lg:text-4xl font-bold text-pink-800">Memories Gallery</h3>
+                <button onclick="closeAlbumPopup()" class="text-4xl font-bold text-gray-400 hover:text-gray-700 transition-colors">&times;</button>
+            </div>
+            <div id="galleryGrid" class="grid grid-cols-2 gap-2 sm:gap-4 flex-grow overflow-y-auto">
+                <!-- Gallery images will be injected here by JS -->
+            </div>
+        </div>
+    </div>
+
+    <audio id="birthdaySong" src="New West - Those Eyes (Lyrics).mp3" loop></audio>
+    <audio id="favSong" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" loop></audio>
+
+    <!-- Full Image Modal -->
+    <div id="fullImagePopup" class="fixed inset-0 bg-black bg-opacity-90 z-50 hidden items-center justify-center" onclick="closeFullImage()">
+        <button class="absolute top-4 right-4 text-white text-5xl font-bold">&times;</button>
+        <img id="fullImage" src="" alt="Full-size image" class="max-w-[90vw] max-h-[90vh] object-contain">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
